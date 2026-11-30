@@ -1,0 +1,6 @@
+[tools]
+python = "3.13"
+
+[tasks.check]
+description = "Test the assembly script and check the home page's own links"
+run = ["python3 -m unittest -v test_assemble", "python3 assemble.py --check"]
